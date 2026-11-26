@@ -1,0 +1,24 @@
+# Python / FastAPI backend
+clinic_backend/venv/
+clinic_backend/.venv/
+clinic_backend/__pycache__/
+clinic_backend/*.py[cod]
+**/__pycache__/
+**/*.py[cod]
+
+# React / Vite frontend
+clinic-frontend/node_modules/
+clinic-frontend/dist/
+clinic-frontend/dist-ssr/
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
+clinic_backend/.env
+clinic-frontend/.env
+
+# OS & logs
+*.log
+.DS_Store
+Thumbs.db
